@@ -1,0 +1,27 @@
+[
+    {
+        "booking_id": 1,
+        "user_id": 1,
+        "barber_id": 2,
+        "hairstyle_id": 1,
+        "services": [
+            "Dye",
+            "Fiber"
+        ],
+        "booking_date": "2026-12-10",
+        "booking_time": "10:30",
+        "status": "Pending"
+    },
+    {
+        "booking_id": 2,
+        "user_id": 2,
+        "barber_id": 1,
+        "hairstyle_id": 2,
+        "services": [
+            "Dye"
+        ],
+        "booking_date": "2026-12-07",
+        "booking_time": "13:00",
+        "status": "Pending"
+    }
+]

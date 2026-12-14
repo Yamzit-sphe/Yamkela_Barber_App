@@ -1,0 +1,14 @@
+#Python virtual environment
+.venv/
+venv/
+
+#Python cache files
+
+__pycache__/
+*.pyc
+
+#Environment variables and secret
+.env
+
+# VS Code settings
+.vscode/
